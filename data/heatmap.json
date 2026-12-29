@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:39:31Z",
+  "generated_at": "2026-12-29T23:19:48Z",
   "total_submissions": 352,
   "grid_size_free": 0.06,
   "grid_size_paid": 0.01,
@@ -4945,8 +4945,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.192763,
-            36.547821
+            140.215283,
+            36.564651
           ]
         },
         "properties": {
@@ -4961,8 +4961,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.356866,
-            36.851245
+            140.352348,
+            36.870512
           ]
         },
         "properties": {
@@ -4977,8 +4977,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            139.520281,
-            37.418897
+            139.516078,
+            37.435494
           ]
         },
         "properties": {
@@ -4993,8 +4993,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.194894,
-            37.406757
+            140.157505,
+            37.385181
           ]
         },
         "properties": {
@@ -5009,8 +5009,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.441553,
-            37.482516
+            140.442514,
+            37.475618
           ]
         },
         "properties": {
@@ -5025,8 +5025,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.183656,
-            37.34341
+            140.187995,
+            37.335379
           ]
         },
         "properties": {
@@ -5041,8 +5041,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.137336,
-            37.371696
+            140.119065,
+            37.381898
           ]
         },
         "properties": {
@@ -5057,8 +5057,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            139.765012,
-            35.552099
+            139.764579,
+            35.548062
           ]
         },
         "properties": {
@@ -5073,8 +5073,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.160427,
-            37.370196
+            140.115894,
+            37.381322
           ]
         },
         "properties": {
@@ -5089,8 +5089,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.192686,
-            37.405752
+            140.141372,
+            37.384158
           ]
         },
         "properties": {
@@ -5105,8 +5105,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.090815,
-            37.33
+            140.08742,
+            37.334067
           ]
         },
         "properties": {
@@ -5121,8 +5121,8 @@
         "geometry": {
           "type": "Point",
           "coordinates": [
-            140.167207,
-            35.855238
+            140.143592,
+            35.815293
           ]
         },
         "properties": {
